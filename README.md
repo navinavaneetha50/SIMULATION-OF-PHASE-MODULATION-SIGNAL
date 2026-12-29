@@ -77,13 +77,15 @@ xlabel("Time (s)");
 ylabel("Amplitude");
 ```
 # TABULATION
-<img width="839" height="1600" alt="image" src="https://github.com/user-attachments/assets/b24fc09b-9d98-4933-bdd6-b530db7ce8a9" />
+<img width="1530" height="1530" alt="image" src="https://github.com/user-attachments/assets/34025f40-8d59-4420-b0f0-466253d7e8be" />
+
 
 # CALCULATION
-<img width="1076" height="1599" alt="image" src="https://github.com/user-attachments/assets/4488eb09-81ae-43f0-9f17-68f3393c084c" />
-<img width="1370" height="1600" alt="image" src="https://github.com/user-attachments/assets/ad46a804-1a45-42c0-82b0-24c28d603849" />
+<img width="1530" height="1530" alt="image" src="https://github.com/user-attachments/assets/e191b12b-42eb-4842-843f-09d298433aca" />
+
 # MODEL GRAPH
-![Uploading image.png…]()
+<img width="1530" height="1530" alt="image" src="https://github.com/user-attachments/assets/ed723a1e-6636-47d0-a9a1-f111083ac993" />
+
 
 
 # RESULT
